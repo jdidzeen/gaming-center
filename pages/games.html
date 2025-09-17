@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Games • NeonArc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="brand" href="../index.html">
+                <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo">
+                <span class="brand-name">NeonArc</span>
+            </a>
+            <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="games.html" class="nav-link active">Games</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="tournaments.html" class="nav-link">Tournaments</a>
+                <a href="booking.html" class="nav-link">Booking</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding:28px 0 40px">
+        <h1 style="margin:0 0 14px">Games Catalog</h1>
+        <p class="muted" style="margin:0 0 18px;color:var(--muted)">Featured PC, Console, and VR titles available at NeonArc.</p>
+
+        <div class="card" style="margin-bottom:14px">
+            <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+                <input id="search" type="search" placeholder="Search games..." style="flex:1;min-width:200px;padding:10px 12px;border-radius:10px;background:#0f111a;border:1px solid rgba(255,255,255,0.08);color:#fff">
+                <select id="platform" style="padding:10px 12px;border-radius:10px;background:#0f111a;border:1px solid rgba(255,255,255,0.08);color:#fff">
+                    <option value="all">All Platforms</option>
+                    <option value="pc">PC</option>
+                    <option value="console">Console</option>
+                    <option value="vr">VR</option>
+                </select>
+                <select id="genre" style="padding:10px 12px;border-radius:10px;background:#0f111a;border:1px solid rgba(255,255,255,0.08);color:#fff">
+                    <option value="all">All Genres</option>
+                    <option value="fps">FPS</option>
+                    <option value="moba">MOBA</option>
+                    <option value="racing">Racing</option>
+                    <option value="sports">Sports</option>
+                    <option value="adventure">Adventure</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="games-grid" class="card-grid">
+            <article class="card" data-title="Valorant" data-platform="pc" data-genre="fps">
+                <h3>Valorant</h3>
+                <p>Tactical 5v5 FPS on high-refresh monitors.</p>
+            </article>
+            <article class="card" data-title="League of Legends" data-platform="pc" data-genre="moba">
+                <h3>League of Legends</h3>
+                <p>Competitive MOBA with ready-to-play setups.</p>
+            </article>
+            <article class="card" data-title="FIFA 24" data-platform="console" data-genre="sports">
+                <h3>FIFA 24</h3>
+                <p>Local co-op on next‑gen consoles.</p>
+            </article>
+            <article class="card" data-title="Gran Turismo" data-platform="console" data-genre="racing">
+                <h3>Gran Turismo</h3>
+                <p>Racing rigs with force‑feedback wheels.</p>
+            </article>
+            <article class="card" data-title="Beat Saber" data-platform="vr" data-genre="adventure">
+                <h3>Beat Saber</h3>
+                <p>Immersive rhythm in our VR arena.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand-inline" href="../index.html">
+                    <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo small">
+                    <span class="brand-name">NeonArc</span>
+                </a>
+                <p class="footer-note">© <span id="year"></span> NeonArc Gaming Center. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="games.html">Games</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="tournaments.html">Tournaments</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+      (function(){
+        const grid = document.getElementById('games-grid');
+        const search = document.getElementById('search');
+        const platform = document.getElementById('platform');
+        const genre = document.getElementById('genre');
+        function normalize(str){return (str||'').toLowerCase().trim();}
+        function applyFilters(){
+          const q = normalize(search.value);
+          const p = platform.value;
+          const g = genre.value;
+          grid.querySelectorAll('.card').forEach(card =>{
+            const title = normalize(card.dataset.title);
+            const cp = card.dataset.platform;
+            const cg = card.dataset.genre;
+            const matchQ = !q || title.includes(q);
+            const matchP = p==='all' || cp===p;
+            const matchG = g==='all' || cg===g;
+            card.style.display = (matchQ && matchP && matchG) ? '' : 'none';
+          });
+        }
+        [search, platform, genre].forEach(el=> el.addEventListener('input', applyFilters));
+      })();
+    </script>
+</body>
+</html>
+
+

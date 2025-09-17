@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tournaments • NeonArc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="brand" href="../index.html">
+                <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo">
+                <span class="brand-name">NeonArc</span>
+            </a>
+            <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="games.html" class="nav-link">Games</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="tournaments.html" class="nav-link active">Tournaments</a>
+                <a href="booking.html" class="nav-link">Booking</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding:28px 0 40px">
+        <h1 style="margin:0 0 18px">Upcoming Tournaments</h1>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Valorant 5v5 – Saturday</h3>
+                <p class="muted" style="color:var(--muted)">Check-in 12:00 • Starts 13:00 • $10 per player</p>
+                <a href="booking.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <div class="card">
+                <h3>FIFA Doubles – Friday Night</h3>
+                <p class="muted" style="color:var(--muted)">Starts 19:00 • $8 per player</p>
+                <a href="booking.html" class="btn btn-ghost">Reserve Spot</a>
+            </div>
+            <div class="card">
+                <h3>League Clash – Next Sunday</h3>
+                <p class="muted" style="color:var(--muted)">Starts 14:00 • $10 per player</p>
+                <a href="booking.html" class="btn btn-ghost">Reserve Spot</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand-inline" href="../index.html">
+                    <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo small">
+                    <span class="brand-name">NeonArc</span>
+                </a>
+                <p class="footer-note">© <span id="year"></span> NeonArc Gaming Center. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="games.html">Games</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="tournaments.html">Tournaments</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
+
+

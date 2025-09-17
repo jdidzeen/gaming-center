@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pricing • NeonArc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="brand" href="../index.html">
+                <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo">
+                <span class="brand-name">NeonArc</span>
+            </a>
+            <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="games.html" class="nav-link">Games</a>
+                <a href="pricing.html" class="nav-link active">Pricing</a>
+                <a href="tournaments.html" class="nav-link">Tournaments</a>
+                <a href="booking.html" class="nav-link">Booking</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding:28px 0 40px">
+        <h1 style="margin:0 0 18px">Pricing & Memberships</h1>
+        <div class="card-grid" style="grid-template-columns:repeat(3,1fr)">
+            <div class="card">
+                <h3>Casual</h3>
+                <p class="muted" style="color:var(--muted)">Pay as you play</p>
+                <ul>
+                    <li>PC/Console: $6 per hour</li>
+                    <li>VR: $10 per 30 min</li>
+                    <li>Snack bar access</li>
+                </ul>
+                <a href="booking.html" class="btn btn-ghost">Book Now</a>
+            </div>
+            <div class="card" style="border-color:rgba(138,92,255,0.45);box-shadow:var(--glow)">
+                <h3>Pro Member</h3>
+                <p class="muted" style="color:var(--muted)">$29 / month</p>
+                <ul>
+                    <li>20% off all sessions</li>
+                    <li>Priority seating</li>
+                    <li>Member-only events</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary">Join Now</a>
+            </div>
+            <div class="card">
+                <h3>Team</h3>
+                <p class="muted" style="color:var(--muted)">$99 / month</p>
+                <ul>
+                    <li>Up to 5 players</li>
+                    <li>Reserved team bay</li>
+                    <li>Coach sessions (1/mo)</li>
+                </ul>
+                <a href="contact.html" class="btn btn-ghost">Talk to us</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand-inline" href="../index.html">
+                    <img src="../assets/logo.svg" alt="NeonArc logo" class="brand-logo small">
+                    <span class="brand-name">NeonArc</span>
+                </a>
+                <p class="footer-note">© <span id="year"></span> NeonArc Gaming Center. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="games.html">Games</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="tournaments.html">Tournaments</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NeonArc Gaming Center</title>
+    <meta name="description" content="NeonArc Gaming Center – Play, compete, and connect. PCs, consoles, VR, tournaments, and memberships.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="brand" href="./">
+                <img src="assets/logo.svg" alt="NeonArc logo" class="brand-logo">
+                <span class="brand-name">NeonArc</span>
+            </a>
+            <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="pages/games.html" class="nav-link">Games</a>
+                <a href="pages/pricing.html" class="nav-link">Pricing</a>
+                <a href="pages/tournaments.html" class="nav-link">Tournaments</a>
+                <a href="pages/booking.html" class="nav-link">Booking</a>
+                <a href="pages/contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>Play. Compete. Connect.</h1>
+                    <p>High-end PCs, next-gen consoles, immersive VR, and weekly tournaments in a neon-lit arena. Welcome to your gaming home.</p>
+                    <div class="hero-ctas">
+                        <a href="pages/booking.html" class="btn btn-primary">Book a Seat</a>
+                        <a href="pages/pricing.html" class="btn btn-ghost">View Memberships</a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <div class="stat">
+                        <span class="stat-value">144Hz</span>
+                        <span class="stat-label">Monitors</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">RTX</span>
+                        <span class="stat-label">GPUs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">Wi‑Fi 6</span>
+                        <span class="stat-label">Gigabit</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why NeonArc</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Premium Rigs</h3>
+                        <p>Custom PCs with the latest CPUs and RTX graphics for max FPS and ultra settings.</p>
+                    </article>
+                    <article class="card">
+                        <h3>VR Arena</h3>
+                        <p>Step into immersive worlds with precise tracking and curated VR titles.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Community & Events</h3>
+                        <p>Weekly tournaments, casual meetups, and LAN nights for every skill level.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Snacks & Lounge</h3>
+                        <p>Fuel up at our cafe bar and relax in our retro lounge between sessions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-flex">
+                <h2>Ready to drop in?</h2>
+                <a href="pages/booking.html" class="btn btn-primary">Reserve Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand-inline" href="./">
+                    <img src="assets/logo.svg" alt="NeonArc logo" class="brand-logo small">
+                    <span class="brand-name">NeonArc</span>
+                </a>
+                <p class="footer-note">© <span id="year"></span> NeonArc Gaming Center. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="pages/games.html">Games</a>
+                <a href="pages/pricing.html">Pricing</a>
+                <a href="pages/tournaments.html">Tournaments</a>
+                <a href="pages/booking.html">Booking</a>
+                <a href="pages/contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+ </html>
+
+
